@@ -1,45 +1,4 @@
-# Discord Username Checker - *OUTDATED, NOT IN SUPPORT UNLESS U FIX IT URSELF OR KNOW WHAT UR DOING!!!* 
-
-```
- _   _                                       
-| | | |___  ___ _ __ _ __   __ _ _ __ ___  ___ 
-| | | / __|/ _ \ '__| '_ \ / _` | '_ ` _ \/ __|
-| |_| \__ \  __/ |  | | | | (_| | | | | | \__ \
- \___/|___/\___|_|  |_| |_|\__,_|_| |_| |_|___/
-                                              
-  ____ _               _             
- / ___| |__   ___  ___| | _____ _ __ 
-| |   | '_ \ / _ \/ __| |/ / _ \ '__|
-| |___| | | |  __/ (__|   <  __/ |   
- \____|_| |_|\___|\___|_|\_\___|_|   
-```
-
-**Version:** UCv1.4.0-stable
-
-A powerful tool for automatically checking the availability of Discord usernames. This tool uses advanced color detection to identify when a username is available in Discord's interface, creating a borderless overlay to track the status area.
-
-## Features
-
-- **Dual-Mode Username Checking**:
-  - **File Sniper**: Types usernames from a wordlist directly into Discord's username field
-  - **Random Sniper**: Generates and checks random 3-4 letter usernames
-- **Visual Detection System**: Uses advanced color detection to identify Discord's success/error messages
-- **Visual Border Overlay**: Shows precisely which area is being monitored
-- **Real-time Discord Notifications**: Sends webhooks when available usernames are found
-- **Colorful Console Interface**: Shows progress with a user-friendly ASCII art interface
-- **Stable Window Management**: Designed to work well alongside Discord without interference
-- **Smart Input Field Management**: Automatically cleans the input field between attempts
-
-## Demo
-
-[Showcase](https://streamable.com/5dr8i5)
-
-## Requirements
-
-- Python 3.6+
-- Windows OS (uses Win32 API for window management)
-- Discord account (to change username)
-- Discord webhook URL (for notifications)
+# Oudated - Don't DM me about it.
 
 ### Dependencies
 
