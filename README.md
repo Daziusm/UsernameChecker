@@ -1,4 +1,4 @@
-# Oudated - Don't DM me about it.
+# Outdated - Don't DM me about it.
 
 ### Dependencies
 
